@@ -9,7 +9,7 @@ Built for the **Superteam Earn × CoinGecko "Long Tail: Consumer Apps"** track
 (1–15 December 2026). It implements the track's own example idea #1,
 "Pre-swap token check", as a finished working web app — not a mockup.
 
-**Live demo:** _(add your deployed URL here)_
+**Live demo:** https://swapcheck-production.up.railway.app
 **Demo video (≤ 3 min):** _(add your YouTube / Loom link here)_
 
 ## Screenshots
