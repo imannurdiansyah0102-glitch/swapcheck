@@ -14,7 +14,9 @@ Built for the **Superteam Earn × CoinGecko "Long Tail: Consumer Apps"** track
 
 ## Screenshots
 
-<!-- TODO: add 2–4 screenshots of a real check (USDC, BONK) before submitting. -->
+![SwapCheck homepage](screenshots/01-home.png)
+
+![BONK check — score 96, Looks OK](screenshots/02-bonk-result.png)
 
 ## How to run
 
